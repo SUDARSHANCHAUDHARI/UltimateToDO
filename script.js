@@ -826,7 +826,7 @@ class AdvancedTodoApp {
                     <div class="todo-details">
                         <div class="todo-header">
                             <span class="todo-text">${this.escapeHtml(todo.text)}</span>
-                            <span class="priority-badge priority-${todo.priority}">${this.escapeHtml(todo.priority)}</span>
+                            <span class="priority-badge priority-${['low', 'medium', 'high'].includes(todo.priority) ? todo.priority : 'medium'}">${this.escapeHtml(todo.priority)}</span>
                             <span class="category-badge">${this.escapeHtml(todo.category)}</span>
                         </div>
                         <div class="todo-meta">
